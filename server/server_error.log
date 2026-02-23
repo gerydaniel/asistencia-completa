@@ -1,0 +1,5 @@
+error: inserción o actualización en la tabla «asistencias» viola la llave foránea «asistencias_persona_id_fkey»
+    at C:\Users\sereci\Downloads\asistencia\server\node_modules\pg-pool\index.js:45:11
+    at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at async C:\Users\sereci\Downloads\asistencia\server\index.js:110:31
+{"length":308,"name":"error","severity":"ERROR","code":"23503","detail":"La llave (persona_id)=(1) no está presente en la tabla «personas».","schema":"transaccional","table":"asistencias","constraint":"asistencias_persona_id_fkey","file":"ri_triggers.c","line":"2539","routine":"ri_ReportViolation"}
